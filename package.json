@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@sveltejs/kit": "3.4.1",
-    "@sveltejs/vite-plugin-svelte": "7.3.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@types/node": "26.6.11",
     "svelte": "5.60.0",
     "svelte-check": "4.7.9",
