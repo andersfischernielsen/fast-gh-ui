@@ -20,7 +20,7 @@
     "@octokit/types": "19.0.0",
     "@sveltejs/adapter-node": "6.0.7",
     "dompurify": "3.5.1",
-    "marked": "18.4.0"
+    "marked": "18.4.1"
   },
   "devDependencies": {
     "@sveltejs/kit": "3.5.1",
