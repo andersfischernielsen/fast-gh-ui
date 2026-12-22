@@ -18,7 +18,7 @@
   "dependencies": {
     "@octokit/rest": "22.0.1",
     "@octokit/types": "19.0.0",
-    "@sveltejs/adapter-node": "6.0.7",
+    "@sveltejs/adapter-node": "6.0.8",
     "dompurify": "3.5.2",
     "marked": "18.4.2"
   },
